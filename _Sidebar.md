@@ -10,8 +10,8 @@
 
 ### 矢口くんを作る！
 
-* [用意するもの](https://github.com/v/wiki/用意するもの)
+* [用意するもの](https://github.com/kobayashiharuto/ARyaguchi_system/wiki/用意するもの)
 * [アニメーション作成](https://github.com/kobayashiharuto/ARyaguchi_system/wiki/アニメーション作成)
 * [アニメーション出力](https://github.com/kobayashiharuto/ARyaguchi_system/wiki/アニメーション出力)
-* [ARアプリへの実装](https://github.com/v/wiki/ARアプリへの実装)
+* [ARアプリへの実装](https://github.com/kobayashiharuto/ARyaguchi_system/wiki/ARアプリへの実装)
 
