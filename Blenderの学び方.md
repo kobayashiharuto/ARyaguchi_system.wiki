@@ -2,7 +2,7 @@
 
 * [Blender 2.8 Beginner Tutorial Series](https://www.youtube.com/playlist?list=PLjEaoINr3zgEq0u2MzVgAaHEBt--xLB6U)
 
-  このチュートリアルシリーズをガッツリやれば、とりあえずBlenderの機能は一通りさらえる。
+  **まずはこれ！** このチュートリアルシリーズをガッツリやれば、とりあえずBlenderの機能は一通りさらえる。
 
 * [Blenderチートシート・基本操作ショートカット一覧表（日本語)](http://rt3dcg.blogspot.com/2019/02/blender280-cheatsheet.html)
 
@@ -16,7 +16,7 @@
 ## モデリングのメソッド
 * [Beginner Modelling Chair Tutorial](https://www.youtube.com/playlist?list=PLjEaoINr3zgEL9UjPTLWQhLFAK7wVaRMR)
 
-  ドーナツチュートリアルを終えて意気揚々と何かを作ろうとすると、「ん...？この形どう作るんだ...？」で大体詰まる。そんなあなたにドーナツおじさんがモデリングチュートリアルを作成してくれたぞ。いたせり尽せりで好きになっちゃうこと請け合い。
+  **次はこれ！** ドーナツチュートリアルを終えて意気揚々と何かを作ろうとすると、「ん...？この形どう作るんだ...？」で大体詰まる。そんなあなたにドーナツおじさんがモデリングチュートリアルを作成してくれたぞ。いたせり尽せりで好きになっちゃうこと請け合い。
 
 * __適当に「なんちゃらの作り方」で検索して動画を見る__
 
